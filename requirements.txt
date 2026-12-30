@@ -1,0 +1,9 @@
+fastapi>=0.121,<1.0        # يتطلب 0.121+ لدعم Depends(scope="function")
+uvicorn[standard]>=0.30
+jinja2>=3.1
+python-multipart>=0.0.9
+httpx>=0.27
+openpyxl>=3.1
+reportlab>=4.0
+psycopg[binary]>=3.1       # لقاعدة PostgreSQL في الإنتاج
+pytest>=8                  # للاختبارات
